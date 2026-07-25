@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "hermes-evolve"
-version = "1.1.0"
-description = "Hot-reload Hermes plugins and rebuild system prompt — /evolve now"
+version = "1.1.1"
+description = "Hot-reload Hermes plugins and rebuild system prompt in-place — /evolve now"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = []
