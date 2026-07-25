@@ -1,0 +1,3 @@
+[submodule "hermes_evolve"]
+	path = hermes_evolve
+	url = https://github.com/nuffin/hermes-evolve.git
